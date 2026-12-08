@@ -1,0 +1,129 @@
+body {
+  margin: 0;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  background-image: url("window sill.png");
+  background-size: cover;
+  background-position: center bottom;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+/* Task bar and form */
+.task-bar {
+  position: sticky;
+  top: 12px;
+  z-index: 10;
+  align-self: flex-start;
+  margin: 12px;
+  padding: 8px;
+  background: #e8c99f;
+  border: 2px solid #93673e;
+  border-radius: 8px;
+  box-shadow: 0 4px 0 #745032;
+  color: #3d2b1e;
+  font-family: system-ui, sans-serif;
+}
+
+#add-task,
+#task-form button[type="submit"] {
+  padding: 8px 14px;
+  border: 1px solid #364326;
+  border-radius: 5px;
+  background: #50633a;
+  color: #fff9eb;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+#add-task:hover,
+#task-form button[type="submit"]:hover {
+  background: #3d502c;
+}
+
+#task-form:not([hidden]) {
+  display: grid;
+  gap: 10px;
+  width: min(270px, calc(100vw - 52px));
+  box-sizing: border-box;
+  margin-top: 10px;
+  padding: 12px;
+  background: #fff2dd;
+  border-radius: 5px;
+}
+
+#task-form label {
+  display: grid;
+  gap: 4px;
+}
+
+#task-form input,
+#task-description {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+}
+
+#difficulty {
+  accent-color: #50633a;
+}
+
+#task-form input:not([type="range"]),
+#task-description {
+  padding: 7px 8px;
+  border: 1px solid #b89a76;
+  border-radius: 4px;
+  background: #fffbf3;
+  font: inherit;
+}
+
+#task-description {
+  resize: vertical;
+}
+
+#tomato-preview {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background-color: green;
+}
+
+/* Plant */
+.plant {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.pot {
+  width: 120px;
+  height: 100px;
+  background-color: #b86143;
+}
+
+.stem {
+  width: 5px;
+  height: 100px;
+  box-sizing: border-box;
+  padding-top: 100px;
+  background-color: green;
+}
+
+.task-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: 5px;
+  width: max-content;
+  height: 100px;
+}
+
+.tomato {
+  border: 0;
+  padding: 0;
+  border-radius: 50%;
+  background-color: green;
+}

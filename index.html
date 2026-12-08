@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Plant tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="task-bar">
+      <button id="add-task" type="button" aria-expanded="false" aria-controls="task-form">
+    + Add task
+  </button>
+
+  <form id="task-form" hidden>
+    <label>
+      <input id="task-name" type="text" placeholder="Task name" required>
+    </label>
+    <label>
+      <textarea id="task-description" placeholder="Task description" rows="4" required></textarea>
+    </label>
+    <label>
+      Due Date
+      <input id="task-due" type="datetime-local" required>
+    </label>
+    <label for="difficulty">Task difficulty</label>
+    <input id="difficulty" type="range" min="1" max="5" step="1" value="1">
+    <output id="difficulty-value" for="difficulty">1</output>
+    <div id="tomato-preview" aria-hidden="true"></div>
+
+    <button type="submit">Save task</button>
+  </form>
+    </header>
+  
+    <div class="plant">
+        <div class="stem" id="stem"></div>
+        <div class="pot"></div>
+    </div>
+  <script src="main.js"></script>
+</body>
+</html>
